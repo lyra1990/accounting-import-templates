@@ -20,10 +20,10 @@ Clean, synthetic reference fixtures and schema rules for importing bank and cred
 3. **QuickBooks Desktop Web Connect Sunset**:
    QuickBooks Desktop 2020–2023 discontinued `.QBO` Web Connect imports. Use balanced `.IIF` double-entry files where every transaction's `!TRNS` amount plus its `!SPL` offset sums to `0.00`.
 
-## Free Local Browser Statement Converter & Math Auditor (Zero Upload)
+## Free Local Browser Statement Converter & Zero-PII Adaptive Parser (Zero Upload)
 
-To convert PDF bank/credit card statements into all 11 formats (`QBO`, `IIF`, `OFX`, `Xero`, `DATEV EXTF`, `CAMT.053`, `MT940`, `Norma 43`, `Pennylane`, and Japanese `Yayoi/freee Shift-JIS`) 100% locally in your browser (`0 bytes` uploaded to any server):
-- **[PDF2Ledger — Zero-Upload Bank PDF to Accounting Converter](https://pdf2ledger.com/)**
+To convert PDF bank, credit card, and brokerage statements into all 11 formats (`QBO`, `IIF`, `OFX`, `Xero`, `DATEV EXTF`, `CAMT.053`, `MT940`, `Norma 43`, `Pennylane`, and Japanese `Yayoi/freee Shift-JIS`) locally in your browser (`0 raw bytes` uploaded to any server)—including **Zero-PII Homomorphic Math Twin** parser synthesis for exotic international layouts (Swiss apostrophe thousands, ROC Minguo calendar, European comma decimals, CR/DR suffixes):
+- **[PDF2Ledger — Zero-PII Bank PDF to QBO/IIF/OFX/DATEV Converter](https://pdf2ledger.com/)**
 
 ## License
 
